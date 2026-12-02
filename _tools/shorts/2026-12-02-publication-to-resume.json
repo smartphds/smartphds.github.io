@@ -1,0 +1,55 @@
+{
+  "voice": "af_heart",
+  "music": true,
+  "slides": [
+    {
+      "kicker": "PhD resume",
+      "title": "One paper.\nOne resume result.",
+      "highlight": "resume result.",
+      "body": "Turn a publication into a line recruiters understand.",
+      "seconds": 5,
+      "say": "You published a paper. Here's how to turn it into one resume line that industry recruiters actually understand."
+    },
+    {
+      "kicker": "Before / after",
+      "title": "Show the work,\nnot the journal.",
+      "highlight": "not the journal.",
+      "before": "Published a first-author paper in a peer-reviewed journal.",
+      "after": "Built an image analysis pipeline that cut processing from days to hours.",
+      "seconds": 8,
+      "say": "Show the work, not the journal. Not, published a first author paper. Instead, built an image analysis pipeline that cut processing from days to hours."
+    },
+    {
+      "kicker": "Step 1",
+      "title": "Start with a strong verb.",
+      "highlight": "strong verb.",
+      "body": "Built. Designed. Analyzed. Led. Not \"was involved in\".",
+      "seconds": 5,
+      "say": "Step one. Start with a strong verb. Built, designed, analyzed, led."
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Name the method in\nthe job post's words.",
+      "highlight": "job post's words.",
+      "body": "Python, mass spec, survey design, finite element models.",
+      "seconds": 6,
+      "say": "Step two. Name the method, using the same words as the job post. Python, mass spec, survey design."
+    },
+    {
+      "kicker": "Step 3",
+      "title": "End with the result.",
+      "highlight": "the result.",
+      "body": "Faster, cheaper, more accurate, or adopted by another team.",
+      "seconds": 6,
+      "say": "Step three. End with the result. Faster, cheaper, more accurate, or used by another team."
+    },
+    {
+      "kicker": "Free",
+      "title": "Get the resume checklist.",
+      "highlight": "checklist.",
+      "body": "No sign-up. Link in the description.",
+      "seconds": 5,
+      "say": "Want more fixes like this? Grab the free P H D resume checklist. No sign up. Link in the description."
+    }
+  ]
+}
