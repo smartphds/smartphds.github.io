@@ -11,7 +11,7 @@ Add new ideas at the bottom. Folders starting with "_" are not published.
 - [x] Management consulting for PhDs: how case interviews work (consulting-case-interviews-for-phds) 2026-11-17
 - [x] The 5 interview questions every PhD gets in industry interviews (phd-industry-interview-questions) 2026-11-24
 - [x] Product management for PhDs: is it right for you? (product-management-for-phds) 2026-12-01
-- [ ] What a CMC scientist does all day
+- [x] What a CMC scientist does all day (cmc-scientist-career-for-phds) 2026-12-08
 - [ ] Patent agent careers for PhDs in science and engineering
 - [ ] Turning publications into resume results
 - [ ] Quant and finance roles for PhDs in physics, math and economics
