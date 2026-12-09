@@ -1,0 +1,47 @@
+{
+  "voice": "af_heart",
+  "music": true,
+  "slides": [
+    {
+      "kicker": "LinkedIn for PhDs",
+      "title": "Your headline is doing\nthe least work.",
+      "highlight": "the least work.",
+      "body": "It shows up next to your name in every search.",
+      "seconds": 5,
+      "say": "Your LinkedIn headline shows up next to your name in every search. For most P H Ds, it's doing the least work. Let's fix it."
+    },
+    {
+      "kicker": "Before / after",
+      "title": "Lead with the role\nyou want.",
+      "highlight": "you want.",
+      "before": "PhD Candidate at State University",
+      "after": "Data Scientist | Python, Statistics, Experimental Design | PhD",
+      "seconds": 8,
+      "say": "Step one. Lead with the role you want. Not, P H D candidate at State University. Instead, data scientist, Python, statistics, experimental design, P H D."
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Borrow 2-3 words\nfrom real job posts.",
+      "highlight": "real job posts.",
+      "body": "Recruiters search by keyword. Use their words, not your lab's.",
+      "seconds": 6.5,
+      "say": "Step two. Borrow two or three skills from real job posts. Recruiters search by keyword, so use their words, not your lab's."
+    },
+    {
+      "kicker": "Step 3",
+      "title": "Add what you deliver.",
+      "highlight": "deliver.",
+      "body": "\"Turns complex research into clear documents.\" Works in any field.",
+      "seconds": 6.5,
+      "say": "Step three. Add what you deliver. For example, turns complex research into clear documents. This works in any field."
+    },
+    {
+      "kicker": "Free",
+      "title": "Get the PhD-to-industry\nchecklist.",
+      "highlight": "checklist.",
+      "body": "Resume and LinkedIn. No sign-up. Link in the description.",
+      "seconds": 5,
+      "say": "Want the full list? Grab the free P H D to industry checklist, resume and LinkedIn. No sign up. Link in the description."
+    }
+  ]
+}
