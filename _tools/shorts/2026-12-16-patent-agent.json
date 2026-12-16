@@ -1,0 +1,47 @@
+{
+  "voice": "af_heart",
+  "music": true,
+  "slides": [
+    {
+      "kicker": "PhD to industry",
+      "title": "Like to write?\nTry patent work.",
+      "highlight": "patent work.",
+      "body": "A patent agent career doesn't need law school.",
+      "seconds": 5,
+      "say": "Love science but like writing even more? Look at patent work. Becoming a patent agent doesn't take law school."
+    },
+    {
+      "kicker": "The job",
+      "title": "Turn inventions into\npatents.",
+      "highlight": "patents.",
+      "body": "Draft applications. Argue with patent examiners. Read new science every week.",
+      "seconds": 6.5,
+      "say": "Patent agents draft patent applications and argue with patent examiners. You read new science every week, without running the experiments."
+    },
+    {
+      "kicker": "The exam",
+      "title": "One exam: the patent bar.",
+      "highlight": "patent bar.",
+      "body": "Run by the USPTO. Tests patent law and procedure, not science.",
+      "seconds": 6.5,
+      "say": "In the U S, you register by passing one exam, the patent bar. It tests patent law and procedure, not science, so plan real study time."
+    },
+    {
+      "kicker": "The way in",
+      "title": "Start as a technical\nspecialist.",
+      "highlight": "specialist.",
+      "before": "Conducted a literature review on cathode materials.",
+      "after": "Analyzed 150+ papers and patents to find gaps in cathode design.",
+      "seconds": 9,
+      "say": "Many law firms hire P H Ds as technical specialists and support you through the exam. On your resume, turn your literature review into prior art analysis."
+    },
+    {
+      "kicker": "Free guide",
+      "title": "Read the full patent\nagent guide.",
+      "highlight": "guide.",
+      "body": "Eligibility, the exam and how to get hired. Link in the description.",
+      "seconds": 5,
+      "say": "Want the details on eligibility, the exam, and getting hired? Read our free patent agent guide. Link in the description."
+    }
+  ]
+}

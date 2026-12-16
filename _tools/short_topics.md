@@ -21,6 +21,6 @@ Mix across fields: tech/data, consulting, biotech/pharma, finance, policy, engin
 - [ ] Science policy careers: where to start
 - [ ] Transferable skills: say "managed a project", not "did research"
 - [ ] Cover letters: the 3-paragraph formula
-- [ ] Patent agent: a career for PhDs who like to write
+- [x] Patent agent: a career for PhDs who like to write (2026-12-16)
 - [ ] The 2-minute "tell me about yourself" for PhDs
 - [ ] Product manager: how PhDs make the jump
