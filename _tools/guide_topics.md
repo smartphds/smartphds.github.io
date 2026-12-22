@@ -13,7 +13,7 @@ Add new ideas at the bottom. Folders starting with "_" are not published.
 - [x] Product management for PhDs: is it right for you? (product-management-for-phds) 2026-12-01
 - [x] What a CMC scientist does all day (cmc-scientist-career-for-phds) 2026-12-08
 - [x] Patent agent careers for PhDs in science and engineering (patent-agent-career-for-phds) 2026-12-15
-- [ ] Turning publications into resume results
+- [x] Turning publications into resume results (publications-on-industry-resume-phd) 2026-12-22
 - [ ] Quant and finance roles for PhDs in physics, math and economics
 - [ ] Quality Assurance vs Quality Control: which fits a PhD?
 - [ ] Science policy careers: how PhDs get started
