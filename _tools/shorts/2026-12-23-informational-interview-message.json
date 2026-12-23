@@ -1,0 +1,55 @@
+{
+  "voice": "af_heart",
+  "music": true,
+  "slides": [
+    {
+      "kicker": "PhD to industry",
+      "title": "Want an informational\ninterview? Send 3 lines.",
+      "highlight": "Send 3 lines.",
+      "body": "Short messages get read. Long ones get skipped.",
+      "seconds": 5,
+      "say": "Want an informational interview with someone in industry? Send just three lines. Here's the formula."
+    },
+    {
+      "kicker": "Line 1",
+      "title": "Say why you picked them.",
+      "highlight": "why you picked them.",
+      "body": "A shared school, field or a post they wrote.",
+      "seconds": 5.5,
+      "say": "Line one. Say why you picked them. A shared school, a shared field, or a post they wrote."
+    },
+    {
+      "kicker": "Line 2",
+      "title": "Who you are, in one\nsentence.",
+      "highlight": "one sentence.",
+      "body": "\"I'm a chemistry PhD exploring data science roles.\"",
+      "seconds": 6,
+      "say": "Line two. Who you are, in one sentence. For example, I'm a chemistry P H D exploring data science roles."
+    },
+    {
+      "kicker": "Line 3",
+      "title": "Make a small, specific ask.",
+      "highlight": "small, specific ask.",
+      "before": "Can you help me find a job?",
+      "after": "Could I ask you 3 questions in a 15-minute call?",
+      "seconds": 8,
+      "say": "Line three. Make a small, specific ask. Not, can you help me find a job. Instead, could I ask you three questions in a fifteen minute call?"
+    },
+    {
+      "kicker": "Then",
+      "title": "Ask for advice, not a job.",
+      "highlight": "advice, not a job.",
+      "body": "No reply? Follow up once after a week.",
+      "seconds": 5.5,
+      "say": "On the call, ask for advice, not a job. No reply? Follow up once after a week."
+    },
+    {
+      "kicker": "Free",
+      "title": "Get the free PhD resume\nchecklist.",
+      "highlight": "checklist.",
+      "body": "No sign-up. Link in the description.",
+      "seconds": 4.5,
+      "say": "Before they ask for your resume, make sure it's ready. Grab our free P H D resume checklist. No sign up. Link in the description."
+    }
+  ]
+}
