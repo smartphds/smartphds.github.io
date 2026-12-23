@@ -12,7 +12,7 @@ Mix across fields: tech/data, consulting, biotech/pharma, finance, policy, engin
 - [x] Consulting case interviews in 30 seconds (2026-11-18)
 - [x] Postdoc or industry? 3 questions to decide (2026-11-11, o1Fdy3CTEI4)
 - [x] Your LinkedIn headline: before/after (2026-12-09, 4orKXSNpMcM)
-- [x] Informational interviews: the 3-line message that gets replies (2026-12-23)
+- [x] Informational interviews: the 3-line message that gets replies (2026-12-23, ab92AXy3jIc)
 - [ ] Regulatory affairs: what the job really is
 - [ ] Salary negotiation: the one sentence to say first
 - [ ] AI skills recruiters want from PhDs in 2026
