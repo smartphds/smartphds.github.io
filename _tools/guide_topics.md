@@ -14,7 +14,7 @@ Add new ideas at the bottom. Folders starting with "_" are not published.
 - [x] What a CMC scientist does all day (cmc-scientist-career-for-phds) 2026-12-08
 - [x] Patent agent careers for PhDs in science and engineering (patent-agent-career-for-phds) 2026-12-15
 - [x] Turning publications into resume results (publications-on-industry-resume-phd) 2026-12-22
-- [ ] Quant and finance roles for PhDs in physics, math and economics
+- [x] Quant and finance roles for PhDs in physics, math and economics (quant-finance-careers-for-phds) 2026-12-29
 - [ ] Quality Assurance vs Quality Control: which fits a PhD?
 - [ ] Science policy careers: how PhDs get started
 - [ ] Medical Science Liaison: is it the right move for you?
