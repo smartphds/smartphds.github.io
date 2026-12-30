@@ -1,0 +1,55 @@
+{
+  "voice": "af_heart",
+  "music": true,
+  "slides": [
+    {
+      "kicker": "PhD to industry",
+      "title": "Physics, math or econ PhD?\nFinance wants you.",
+      "highlight": "Finance wants you.",
+      "body": "No finance degree needed.",
+      "seconds": 5,
+      "say": "Physics, math or economics P H D? Finance wants you. And you don't need a finance degree."
+    },
+    {
+      "kicker": "Know the roles",
+      "title": "\"Quant\" is five different jobs.",
+      "highlight": "five different jobs.",
+      "body": "Researcher. Trader. Developer. Strats. Model risk.",
+      "seconds": 6.5,
+      "say": "Quant is really five jobs. Researcher, trader, developer, strats, and model risk."
+    },
+    {
+      "kicker": "Hidden route",
+      "title": "Model validation is like\npeer review.",
+      "highlight": "peer review.",
+      "body": "Banks hire statisticians and economists to test their models.",
+      "seconds": 6.5,
+      "say": "Economists often miss this one. Banks hire people to test their models. It feels a lot like peer review."
+    },
+    {
+      "kicker": "Interviews",
+      "title": "Practice probability\nout loud.",
+      "highlight": "out loud.",
+      "body": "Expected value, statistics, Python and your research.",
+      "seconds": 6.5,
+      "say": "Interviews test probability, statistics, coding, and your research. Practice solving problems out loud."
+    },
+    {
+      "kicker": "Your resume",
+      "title": "Lead with methods,\nnot topics.",
+      "highlight": "methods,",
+      "before": "Studied turbulence in plasma simulations.",
+      "after": "Built a Python pipeline to fit models to 2TB of data.",
+      "seconds": 8,
+      "say": "On your resume, lead with methods, not topics. Not, studied turbulence in plasma simulations. Instead, built a Python pipeline to fit models to two terabytes of data."
+    },
+    {
+      "kicker": "Free guide",
+      "title": "Read the full quant\ncareers guide.",
+      "highlight": "careers guide.",
+      "body": "Roles, interviews and pay. Link in the description.",
+      "seconds": 5,
+      "say": "Want the roles, interviews and pay in detail? Read our free quant careers guide. Link in the description."
+    }
+  ]
+}
