@@ -17,7 +17,7 @@ Mix across fields: tech/data, consulting, biotech/pharma, finance, policy, engin
 - [ ] Salary negotiation: the one sentence to say first
 - [ ] AI skills recruiters want from PhDs in 2026
 - [ ] Medical Science Liaison: is it for you?
-- [x] Quant and finance roles for physics, math and stats PhDs (2026-12-30)
+- [x] Quant and finance roles for physics, math and stats PhDs (2026-12-30, EHMQm2WlNTI)
 - [ ] Science policy careers: where to start
 - [ ] Transferable skills: say "managed a project", not "did research"
 - [ ] Cover letters: the 3-paragraph formula
